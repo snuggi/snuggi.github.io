@@ -1,2 +1,2 @@
-# teslasnuggi.github.io
+# snuggi.github.io
 Tesla Repo
